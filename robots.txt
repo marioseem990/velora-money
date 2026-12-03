@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://velora-money.vercel.app/sitemap.xml
+Sitemap: https://velora-money.pages.dev/sitemap.xml
